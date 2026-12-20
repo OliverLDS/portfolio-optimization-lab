@@ -99,6 +99,7 @@ modules/                Thirteen explanations, examples, UIs and servers
 data/                   Synthetic population documentation
 examples/               Reproducible figure generation
 experiments/            Pre-specified Monte Carlo design, results and figures
+validation/             Independent numerical and experimental audit
 tests/                  Base R numerical and reactive assertions
 docs/                   Notation, methodology, references, status, figures
 scripts/                Dependency installer, loader, app and test runners
@@ -113,6 +114,12 @@ The [research experiments](experiments/README.md) use shared Monte Carlo draws, 
 Rscript experiments/run_experiments.R
 Rscript experiments/plot_results.R
 ```
+
+## Independent audit
+
+The [independent audit](docs/independent_audit.md) verified all four principal synthetic research claims with qualifications. The audit compared the robust optimizers against independent SLSQP, exhaustive grids and global optimality certificates across 307 cases. It also reproduced the experimental evidence and corrected three numerical or export edge cases. All nine test files pass. The independent reference uses the optional `nloptr` package. Actual ECOS execution remains pending.
+
+For the audit commands, tolerances and dependency installation, see [validation/README.md](validation/README.md). Strict empirical Sharpe win probabilities include floating-point differences. The audit also reports sensitivity to a numerical tie tolerance.
 
 ## Reproducibility and limitations
 
