@@ -27,9 +27,9 @@ ellipsoid_worst <- function(w, mu, shape, delta) {
   stopifnot(length(w) == length(mu), delta >= 0, is.finite(delta))
   B <- uncertainty_factor(shape)
   Bw <- drop(B %*% w)
-  direction <- drop(crossprod(B, Bw))
-  norm_w <- sqrt(sum(Bw^2))
-  adjustment <- if (norm_w > 1e-13) -delta * direction / norm_w else rep(0, length(w))
+  scale <- max(abs(Bw))
+  norm_w <- if (scale > 0) scale * sqrt(sum((Bw / scale)^2)) else 0
+  adjustment <- if (norm_w > 0) -delta * drop(crossprod(B, Bw / norm_w)) else rep(0, length(w))
   list(mu = mu + adjustment, return = sum(w * mu) - delta * norm_w,
        penalty = delta * norm_w)
 }
@@ -69,7 +69,7 @@ ellipsoid_robust <- function(mu, covariance, shape, delta, lambda = 3,
   fx <- solve_at(x)
   fy <- solve_at(y)
   iterations <- 0L
-  while (b - a > tolerance * max(upper, 1) && iterations < max_iterations) {
+  while (b - a > tolerance * upper && iterations < max_iterations) {
     if (fx$value < fy$value) {
       b <- y
       y <- x
@@ -85,7 +85,7 @@ ellipsoid_robust <- function(mu, covariance, shape, delta, lambda = 3,
     }
     iterations <- iterations + 1L
   }
-  if (b - a > tolerance * max(upper, 1)) stop("Robust scalar search did not converge.")
+  if (b - a > tolerance * upper) stop("Robust scalar search did not converge.")
   candidates <- list(fx, fy, solve_at(lower), solve_at(upper))
   best <- candidates[[which.min(vapply(candidates, function(z) z$value, numeric(1)))]]
   w <- best$weights

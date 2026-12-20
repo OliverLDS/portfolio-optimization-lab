@@ -177,6 +177,10 @@ write_replicates <- function(records, scenario, path) {
                     method = method, error = record$errors[, j], values, weights)
       rows$mean_only_error <- if (method == "Markowitz") record$isolation_errors[, "mean_only_L1"] else ""
       rows$covariance_only_error <- if (method == "Markowitz") record$isolation_errors[, "covariance_only_L1"] else ""
+      # Seventeen significant digits round-trip IEEE double values, including
+      # last-bit differences that determine the strict win and tie counts.
+      doubles <- vapply(rows, is.double, logical(1))
+      rows[doubles] <- lapply(rows[doubles], function(x) sprintf("%.17g", x))
       write.table(rows, file, sep = ",", row.names = FALSE, col.names = first, append = !first)
       first <- FALSE
     }

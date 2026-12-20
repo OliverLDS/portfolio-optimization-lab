@@ -81,6 +81,19 @@ stopifnot(identical(first$values[, "1/N", "realized_sharpe"],
                     a[["240"]]$values[, "1/N", "realized_sharpe"]))
 summary <- summarize_scenario("gaussian", a, config)
 stopifnot(nrow(summary$parameters) == 90, all(summary$metadata$unique_allocations_failed == 0))
+# The raw export must preserve even adjacent doubles for strict comparisons.
+raw_path <- tempfile("raw-research-")
+dir.create(raw_path)
+a[["24"]]$values[1, "Markowitz", "population_sharpe"] <- 1
+a[["24"]]$values[1, "Ellipsoid robust", "population_sharpe"] <- 1 + .Machine$double.eps
+write_replicates(a, "gaussian", raw_path)
+raw <- read.csv(gzfile(file.path(raw_path, "replicates_gaussian.csv.gz")))
+nom <- raw$population_sharpe[raw$T == 24 & raw$method == "Markowitz"]
+rob <- raw$population_sharpe[raw$T == 24 & raw$method == "Ellipsoid robust"]
+stopifnot(identical(nom, a[["24"]]$values[, "Markowitz", "population_sharpe"]),
+          identical(rob, a[["24"]]$values[, "Ellipsoid robust", "population_sharpe"]),
+          rob[1] > nom[1])
+unlink(raw_path, recursive = TRUE)
 d <- c(1, 2, 3, NA)
 s <- paired_summary(d, c(0, 0, 0, 0))
 stopifnot(s["n"] == 3, s["mean"] == 2,

@@ -63,6 +63,8 @@ The following table uses the stationary Gaussian market at T = 60. The CI is for
 
 The Black–Litterman result reflects this particular pre-specified equilibrium prior and relative view. Its performance cannot establish the superiority of an arbitrary view-based model. Box robustness is more pessimistic for coordinate errors, and underperforms nominal Markowitz in this stationary configuration. The long-only maximum-Sharpe portfolio maximizes training Sharpe rather than the fixed-λ utility. Its realized difference at T = 60 is +0.0045 with CI [−0.0007, 0.0097], so a positive population difference does not imply a resolved realized advantage.
 
+Win probabilities above count strict positive floating-point differences. In a numerical sensitivity check treating absolute Sharpe differences of at most 10⁻¹² as ties, the Gaussian T = 60 ellipsoid-versus-Markowitz population win probability is 75.5% instead of 77.3%, with 4.3% numerical ties. The mean difference and its confidence interval remain the reported values. See the [independent audit](independent_audit.md) for the calculation and raw-export precision correction.
+
 Distributional information at T = 60 for the three main strategies follows. The population standard deviation reflects different estimated allocations. The realized standard deviation additionally includes evaluation-sample noise.
 
 | Method | Population median / SD | Population 5th–95th percentile | Realized median / SD | Realized 5th–95th percentile |
