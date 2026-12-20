@@ -1,0 +1,7 @@
+source("scripts/load_core.R")
+m <- synthetic_market()
+prior <- equilibrium_returns(m$covariance,equal_weight(5),6,.02)
+P <- rbind(c(1,0,0,0,0),c(1,-1,0,0,0))
+fit <- black_litterman(prior,m$covariance,P,c(.09,.02),diag(.0009,2))
+print(cbind(prior,posterior=fit$mu))
+print(mean_variance(fit$mu,m$covariance))

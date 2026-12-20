@@ -1,0 +1,31 @@
+# Implementation status
+
+Plan: validate foundation, classical methods, estimation improvements, robust methods, probability ambiguity, comparative simulation, then Shiny integration. Each phase is tested before proceeding. This is an educational project using synthetic monthly observations and annualized moments.
+
+## Phase 1 — Foundation
+Implemented AGENTS.md, DESCRIPTION, R/data_generation.R, R/portfolio_metrics.R, R/constraints.R, scripts and notation. R 4.2.3, shiny and quadprog installed. The synthetic covariance is positive definite. Foundation assertions passed (1 test file). ECOSolveR absent; optional only.
+
+## Phase 2 — Classical methods
+Added equal_weight.R, mean_variance.R, minimum_variance.R, maximum_sharpe.R, estimation_error.R and test_02_classical.R. Analytical/QP agreement, target frontier, negative-excess case, feasibility and reproducibility passed (2 test files). The unrestricted maximum-Sharpe formula requires a positive normalization; unsupported cases raise an error. No new dependencies.
+
+## Phase 3 — Estimation improvements
+Added covariance_shrinkage.R, black_litterman.R and test_03_estimation.R. Shrinkage uses a user-chosen intensity (generic linear shrinkage), not an estimated Ledoit-Wolf intensity. Endpoint invariants, unchanged posterior for consistent views and limiting high-confidence views passed (3 test files). No new dependencies.
+
+## Phase 4 — Robust methods
+Added robust_box.R, robust_ellipsoid.R, robust_socp.R, robust_zero_net_alpha.R and test_04_robust.R. Verified Ceria and Stubbs (2006), Section 4.1 equations (10)–(13) from the author paper. Numerical solver uses convex scalar minimization and QP with a dual optimality gap, including projected singular uncertainty shapes. Box corners, independently sampled ellipse boundary, monotonic worst-case return, zero radius, zero-net restriction, epigraph equality and nonconvergence tests passed (4 test files). Optional ECOSolveR adapter implemented but unavailable locally; its independent comparison is conditional and unverified. No new required dependencies.
+
+## Phase 5 — Probability ambiguity
+Added credal_sets.R and test_05_credal.R. Implemented contamination-class vertices, exact extreme-point expectation bounds and a transparent two-asset allocation grid. Probability normalization, endpoints, nested-set utility and feasibility passed (5 test files). No new dependencies.
+
+## Phase 6 — Comparative simulation
+Added simulation.R and test_06_simulation.R. Includes eight estimated/model-free methods and three population oracles, paired training samples and independent evaluation samples, concentration, estimation errors, and L1 weight variability between independent repetitions. This is a single-period constant-weight experiment without a chronological rebalancing model, so realized turnover and costs are omitted. Reproducibility and allocation constraints passed (6 test files). No new dependencies.
+
+## Phase 7 — Integration and verification
+Created app.R, modules/shared.R, 13 module READMEs, examples, UIs and servers, README.md, LICENSE, data/README.md, methodology, learning path, references and three generated figures. Required dependencies installed already (R 4.2.3, Shiny 1.8.0, quadprog). The dependency installer completed, all 13 standalone examples executed, all default plots rendered, and all 13 modules passed the Shiny reactive plot/table/interpretation checks. A control-minimum/maximum computational sweep passed after improving near-zero-norm numerical stability and adding high-radius zero-net-alpha assertions. Cairo bitmap graphics avoid the local Quartz font issue. Seven test files pass, including the Shiny integration tests.
+
+Unverified items:
+- Actual browser/server launch: running shiny::runApp(".") initialized the app and reached the listener startup, but the sandbox denied createTcpServer. Reactive module tests exercise the app's server logic and rendering without a TCP listener. A browser-level navigation and reset check remains to be performed on a machine that permits localhost listening.
+- Optional genuine ECOS solve: ECOSolveR is absent and CRAN index access is blocked in the local environment. The optional comparison is asserted automatically when installed.
+- Local Git initialization: git init -b main failed because the workspace's .git path is read-only. The repository at [OliverLDS/portfolio-optimization-lab](https://github.com/OliverLDS/portfolio-optimization-lab) is managed through the GitHub connector for publication.
+
+The required computational and educational artifacts are present. Environment-dependent launch and optional solver checks remain pending.

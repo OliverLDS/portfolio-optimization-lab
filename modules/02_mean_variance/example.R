@@ -1,0 +1,5 @@
+source("scripts/load_core.R")
+m <- synthetic_market()
+print(mean_variance(m$mu,m$covariance,3))
+print(mean_variance(m$mu,m$covariance,3,FALSE))
+print(head(efficient_frontier(m$mu,m$covariance)))

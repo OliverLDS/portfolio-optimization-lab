@@ -1,0 +1,6 @@
+source("scripts/load_core.R")
+fit <- credal_portfolio(epsilon=.2)
+print(fit$vertices)
+print(fit$weights)
+print(fit$expectation)
+print(fit$utility)

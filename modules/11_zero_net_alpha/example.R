@@ -1,0 +1,7 @@
+source("scripts/load_core.R")
+m <- synthetic_market()
+C <- mean_uncertainty_shape(m$covariance,60)
+C0 <- zero_net_shape(C)
+fit <- zero_net_robust(m$mu,m$covariance,C,1.5)
+print(fit)
+print(ellipsoid_worst(fit$weights,m$mu,C0,1.5))

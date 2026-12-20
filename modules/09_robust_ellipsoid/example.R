@@ -1,0 +1,8 @@
+source("scripts/load_core.R")
+m <- synthetic_market()
+C <- mean_uncertainty_shape(m$covariance,60)
+print(confidence_radius(.95,5))
+print(confidence_radius(.95,5,60))
+fit <- ellipsoid_robust(m$mu,m$covariance,C,1.5)
+print(fit)
+print(ellipsoid_worst(fit$weights,m$mu,C,1.5))

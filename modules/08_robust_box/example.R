@@ -1,0 +1,6 @@
+source("scripts/load_core.R")
+m <- synthetic_market()
+bounds <- sqrt(diag(mean_uncertainty_shape(m$covariance,60)))
+w <- box_robust(m$mu,m$covariance,bounds)
+print(w)
+print(c(nominal=sum(w*m$mu),worst=box_worst_return(w,m$mu,bounds)))

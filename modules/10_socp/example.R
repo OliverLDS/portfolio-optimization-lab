@@ -1,0 +1,5 @@
+source("scripts/load_core.R")
+m <- synthetic_market()
+C <- mean_uncertainty_shape(m$covariance,60)
+print(conic_comparison(m$mu,m$covariance,C,1.5))
+if(requireNamespace("ECOSolveR",quietly=TRUE)) print(solve_socp(m$mu,m$covariance,C,1.5))

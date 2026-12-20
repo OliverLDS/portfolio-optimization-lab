@@ -1,0 +1,6 @@
+source("scripts/load_core.R")
+m <- synthetic_market()
+w <- minimum_variance(m$covariance)
+print(w)
+print(portfolio_metrics(w,m$mu,m$covariance))
+print(minimum_variance(m$covariance,FALSE))

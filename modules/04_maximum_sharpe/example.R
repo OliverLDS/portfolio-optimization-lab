@@ -1,0 +1,5 @@
+source("scripts/load_core.R")
+m <- synthetic_market()
+w <- maximum_sharpe(m$mu,m$covariance,.02)
+print(w)
+print(portfolio_metrics(w,m$mu,m$covariance,.02))

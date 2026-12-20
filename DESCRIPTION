@@ -1,0 +1,10 @@
+Package: portfolioOptimizationLab
+Type: Project
+Title: Portfolio Optimization Lab
+Version: 0.1.0
+Description: Educational experiments in portfolio optimization and estimation uncertainty.
+License: MIT
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: shiny, quadprog
+Suggests: ECOSolveR

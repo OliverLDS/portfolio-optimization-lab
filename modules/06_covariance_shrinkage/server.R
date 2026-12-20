@@ -1,0 +1,25 @@
+compute <- function(p) {
+  m <- synthetic_market()
+  est <- estimate_moments(simulate_returns(p$T,m$mu,m$covariance,seed=p$seed))
+  F <- shrinkage_target(est$covariance,p$target)
+  S <- shrink_covariance(est$covariance,p$alpha,p$target)
+  w <- cbind(Sample=minimum_variance(est$covariance),Shrunk=minimum_variance(S))
+  list(est=est,F=F,S=S,w=w,m=m,p=p,table=data.frame(condition=c(covariance_condition(est$covariance),covariance_condition(S)),row.names=c("Sample","Shrunk")))
+}
+draw <- function(x) {
+  par(mfrow = c(3, 2), mar = c(5, 4, 3, 1))
+  limits <- range(x$est$covariance,x$F,x$S)
+  matrix_plot(x$est$covariance,"Sample covariance",limits)
+  matrix_plot(x$F,"Target",limits)
+  matrix_plot(x$S,"Shrunk covariance",limits)
+  eigenvalues <- cbind(eigen(x$est$covariance)$values,eigen(x$S)$values)
+  matplot(eigenvalues,type="b",pch=19,lty=1,col=lab_colors[1:2],xlab="Eigenvalue rank",ylab="Eigenvalue",main="Spectrum")
+  legend("topright",c("Sample","Shrunk"),col=lab_colors[1:2],lty=1,bty="n")
+  allocation_plot(x$w,x$m$assets)
+  intensity <- seq(0,1,length.out=31)
+  weights <- sapply(intensity,function(a) minimum_variance(shrink_covariance(x$est$covariance,a,x$p$target)))
+  matplot(intensity,t(weights),type="l",lty=1,col=lab_colors,xlab="Shrinkage intensity",ylab="Weight",main="Portfolio stability")
+  legend("topright", c("US", "Intl", "Emerging", "Treasury", "Corporate"), col=lab_colors, lty=1, cex=.65, bty="n")
+}
+interpret <- function(x) sprintf("Condition number %.1f becomes %.1f. The L1 difference between minimum-variance allocations is %.3f. Alter α to explore the covariance bias–variance trade-off.", x$table[1,1],x$table[2,1],sum(abs(x$w[,1]-x$w[,2])))
+module_server <- function(id) experiment_server(id, controls, compute, draw, interpret, height = 870)
