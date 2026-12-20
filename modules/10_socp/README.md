@@ -14,7 +14,7 @@ Convex cone constraints, semidefinite C, positive definite Σ. Full investment a
 
 ## 4. Numerical implementation
 
-**R/robust_socp.R**, conic_comparison(), evaluates equivalent formulations and cone residuals at the scalar/QP optimum from ellipsoid_robust(). Optional solve_socp() sends actual cone matrices to ECOSolveR. See [status](../../docs/status.md) for optional solver validation.
+**R/robust_socp.R**, conic_comparison(), evaluates equivalent formulations and cone residuals at the scalar/QP optimum from ellipsoid_robust(). Optional solve_socp() sends actual cone matrices to ECOSolveR. The [independent hosted validation](../../docs/hosted_validation.md) checked actual conic solutions against general and independent numerical references.
 
 ## 5. Interactive experiment
 

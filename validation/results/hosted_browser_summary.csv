@@ -1,0 +1,14 @@
+workflow_run_id,module,passed
+50598276433,01_equal_weight,TRUE
+50598276433,02_mean_variance,TRUE
+50598276433,03_minimum_variance,TRUE
+50598276433,04_maximum_sharpe,TRUE
+50598276433,05_estimation_error,TRUE
+50598276433,06_covariance_shrinkage,TRUE
+50598276433,07_black_litterman,TRUE
+50598276433,08_robust_box,TRUE
+50598276433,09_robust_ellipsoid,TRUE
+50598276433,10_socp,TRUE
+50598276433,11_zero_net_alpha,TRUE
+50598276433,12_credal_sets,TRUE
+50598276433,13_comparative_simulation,TRUE

@@ -1,5 +1,7 @@
 # Independent mathematical, numerical and experimental audit
 
+**Follow-up status: PASS for numerical and browser validation.** The two checks that were pending in this historical audit completed successfully in the [hosted follow-up](hosted_validation.md), which records 911 optimal ECOS executions and 13 passing live browser modules. The audit below preserves the original findings, evidence and environment limitations at the time of that audit.
+
 ## Executive summary
 
 **PASS WITH LIMITATIONS** for the principal synthetic research findings, with independent ECOS validation blocked. The original full experiment reproduced exactly on the supplied working files. All four principal claims are verified with qualifications. Independent SLSQP, exhaustive two-asset grids and feasible norm-dual bounds support the original robust optimizer's numerical accuracy across a deliberately heterogeneous matrix. Two scale-sensitive edge cases in the general ellipsoid implementation and loss of exact floating-point ties in the optional raw export were confirmed. They do not invalidate the published mean differences, intervals or concentration findings. The audit evidence below describes the original implementation before corrections.

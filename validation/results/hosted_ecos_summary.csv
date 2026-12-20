@@ -1,0 +1,4 @@
+workflow_run_id,method,optimal_executions,expected_rejections,max_objective_difference,max_budget_violation,max_negative_weight,max_cone_violation,max_primal_residual,max_dual_residual,max_independent_dual_gap
+50598276433,ECOS,304,3,3.440231e-10,2.906053e-11,8.190677e-12,1.778542e-10,7.800823e-10,4.815631e-11,7.998315e-07
+50598276433,ECOS_loose,304,3,2.822950e-08,8.150611e-10,7.560543e-10,1.930846e-08,1.851948e-08,4.519405e-09,4.572010e-07
+50598276433,ECOS_production,303,4,1.992195e-09,2.973377e-11,6.633478e-12,1.355643e-09,7.204935e-09,7.094793e-10,3.856963e-07

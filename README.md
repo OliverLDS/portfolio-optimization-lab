@@ -117,15 +117,15 @@ Rscript experiments/plot_results.R
 
 ## Independent audit
 
-The [independent audit](docs/independent_audit.md) verified all four principal synthetic research claims with qualifications. The audit compared the robust optimizers against independent SLSQP, exhaustive grids and global optimality certificates across 307 cases. It also reproduced the experimental evidence and corrected three numerical or export edge cases. All nine test files pass. The independent reference uses the optional `nloptr` package. Actual ECOS execution remains pending.
+The [independent audit](docs/independent_audit.md) verified all four principal synthetic research claims with qualifications. The audit compared the robust optimizers against independent SLSQP, exhaustive grids and global optimality certificates across 307 cases. It also reproduced the experimental evidence and corrected three numerical or export edge cases. All nine test files pass. The independent reference uses the optional `nloptr` package. The subsequent [hosted validation](docs/hosted_validation.md) passed all 911 actual ECOS solves and live Chrome navigation, updates and resets across all 13 modules. The current numerical and browser validation verdict is **PASS**.
 
-For the audit commands, tolerances and dependency installation, see [validation/README.md](validation/README.md). Strict empirical Sharpe win probabilities include floating-point differences. The audit also reports sensitivity to a numerical tie tolerance.
+For the audit commands, tolerances and optional validation dependencies, see [validation/README.md](validation/README.md). Strict empirical Sharpe win probabilities include floating-point differences. The audit also reports sensitivity to a numerical tie tolerance.
 
 ## Reproducibility and limitations
 
 Examples use explicit seeds wherever sampling is involved. The comparative laboratory shares each training and evaluation draw across methods, evaluates population and realized outcomes separately, and reports distributions. No chronological trading model, turnover or transaction costs are included. The uncertainty models are assumptions rather than universal prescriptions; robust methods can underperform, and estimates may still produce corner solutions.
 
-The lab uses generic linear shrinkage with student-chosen intensity. The zero-net-alpha uncertainty restriction follows the original Ceria–Stubbs formulation, embedded in the lab's penalized objective. The optional ECOS solver path is conditionally tested when installed. See [implementation status](docs/status.md) for actual validation and known limitations.
+The lab uses generic linear shrinkage with student-chosen intensity. The zero-net-alpha uncertainty restriction follows the original Ceria–Stubbs formulation, embedded in the lab's penalized objective. The optional ECOS solver path was independently validated with ECOSolveR installed on the hosted runner. See [implementation status](docs/status.md) for actual validation and known limitations.
 
 ## References
 
