@@ -1,0 +1,577 @@
+"scenario","T","method","metric","field","published","recalculated"
+"gaussian",24,"GMV","population_sharpe","win_probability",0.719,0.719
+"gaussian",24,"GMV","population_sharpe","tie_probability",0,0.001
+"gaussian",24,"Maximum Sharpe","population_sharpe","win_probability",0.583,0.539
+"gaussian",24,"Maximum Sharpe","population_sharpe","tie_probability",0.021,0.115
+"gaussian",24,"Maximum Sharpe","realized_sharpe","win_probability",0.518,0.477
+"gaussian",24,"Maximum Sharpe","realized_sharpe","tie_probability",0.022,0.1
+"gaussian",24,"Shrinkage","population_sharpe","win_probability",0.628,0.568
+"gaussian",24,"Shrinkage","population_sharpe","tie_probability",0.013,0.135
+"gaussian",24,"Shrinkage","realized_sharpe","win_probability",0.529,0.485
+"gaussian",24,"Shrinkage","realized_sharpe","tie_probability",0.026,0.111
+"gaussian",24,"Box robust","population_sharpe","win_probability",0.47,0.405
+"gaussian",24,"Box robust","population_sharpe","tie_probability",0.019,0.14
+"gaussian",24,"Box robust","realized_sharpe","win_probability",0.457,0.406
+"gaussian",24,"Box robust","realized_sharpe","tie_probability",0.025,0.128
+"gaussian",24,"Ellipsoid robust","population_sharpe","win_probability",0.756,0.729
+"gaussian",24,"Ellipsoid robust","population_sharpe","tie_probability",0.025,0.08
+"gaussian",24,"Ellipsoid robust","realized_sharpe","win_probability",0.627,0.598
+"gaussian",24,"Ellipsoid robust","realized_sharpe","tie_probability",0.009,0.072
+"gaussian",24,"lambda=1,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.686,0.579
+"gaussian",24,"lambda=1,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.031,0.238
+"gaussian",24,"lambda=1,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.616,0.526
+"gaussian",24,"lambda=1,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.025,0.207
+"gaussian",24,"lambda=3,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.722,0.676
+"gaussian",24,"lambda=3,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.015,0.121
+"gaussian",24,"lambda=3,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.615,0.565
+"gaussian",24,"lambda=3,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.016,0.111
+"gaussian",24,"lambda=5,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.724,0.685
+"gaussian",24,"lambda=5,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.018,0.077
+"gaussian",24,"lambda=5,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.608,0.583
+"gaussian",24,"lambda=5,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.018,0.064
+"gaussian",24,"lambda=1,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.77,0.721
+"gaussian",24,"lambda=1,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.016,0.108
+"gaussian",24,"lambda=1,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.651,0.611
+"gaussian",24,"lambda=1,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.018,0.106
+"gaussian",24,"lambda=3,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.756,0.729
+"gaussian",24,"lambda=3,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.025,0.08
+"gaussian",24,"lambda=3,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.627,0.598
+"gaussian",24,"lambda=3,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.009,0.072
+"gaussian",24,"lambda=5,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.722,0.7
+"gaussian",24,"lambda=5,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.006,0.052
+"gaussian",24,"lambda=5,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.615,0.599
+"gaussian",24,"lambda=5,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.007,0.039
+"gaussian",24,"lambda=1,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.859,0.845
+"gaussian",24,"lambda=1,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.002,0.027
+"gaussian",24,"lambda=1,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.68,0.668
+"gaussian",24,"lambda=1,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.003,0.03
+"gaussian",24,"lambda=3,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.789,0.775
+"gaussian",24,"lambda=3,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.001,0.031
+"gaussian",24,"lambda=3,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.628,0.622
+"gaussian",24,"lambda=3,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.004,0.023
+"gaussian",24,"lambda=5,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.73,0.722
+"gaussian",24,"lambda=5,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.002,0.02
+"gaussian",24,"lambda=5,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.61,0.606
+"gaussian",24,"lambda=5,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.002,0.015
+"gaussian",24,"lambda=1,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.89,0.887
+"gaussian",24,"lambda=1,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.005
+"gaussian",24,"lambda=1,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.694,0.691
+"gaussian",24,"lambda=1,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.007
+"gaussian",24,"lambda=3,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.79,0.789
+"gaussian",24,"lambda=3,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.001,0.008
+"gaussian",24,"lambda=3,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.625,0.623
+"gaussian",24,"lambda=3,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.001,0.006
+"gaussian",24,"lambda=5,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.732,0.727
+"gaussian",24,"lambda=5,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.007
+"gaussian",24,"lambda=5,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.603,0.6
+"gaussian",24,"lambda=5,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.001,0.005
+"gaussian",24,"lambda=1,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.891,0.89
+"gaussian",24,"lambda=1,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.002
+"gaussian",24,"lambda=1,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.687,0.685
+"gaussian",24,"lambda=1,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.002
+"gaussian",24,"lambda=3,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.788,0.787
+"gaussian",24,"lambda=3,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.006
+"gaussian",24,"lambda=3,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.621,0.62
+"gaussian",24,"lambda=3,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.001,0.005
+"gaussian",24,"lambda=5,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.719,0.714
+"gaussian",24,"lambda=5,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.006
+"gaussian",24,"lambda=5,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.593,0.59
+"gaussian",24,"lambda=5,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.001,0.004
+"gaussian",36,"Maximum Sharpe","population_sharpe","win_probability",0.588,0.553
+"gaussian",36,"Maximum Sharpe","population_sharpe","tie_probability",0.019,0.089
+"gaussian",36,"Maximum Sharpe","realized_sharpe","win_probability",0.519,0.493
+"gaussian",36,"Maximum Sharpe","realized_sharpe","tie_probability",0.016,0.065
+"gaussian",36,"Shrinkage","population_sharpe","win_probability",0.601,0.557
+"gaussian",36,"Shrinkage","population_sharpe","tie_probability",0.015,0.101
+"gaussian",36,"Shrinkage","realized_sharpe","win_probability",0.517,0.483
+"gaussian",36,"Shrinkage","realized_sharpe","tie_probability",0.017,0.084
+"gaussian",36,"Box robust","population_sharpe","win_probability",0.483,0.437
+"gaussian",36,"Box robust","population_sharpe","tie_probability",0.021,0.117
+"gaussian",36,"Box robust","realized_sharpe","win_probability",0.466,0.431
+"gaussian",36,"Box robust","realized_sharpe","tie_probability",0.015,0.098
+"gaussian",36,"Ellipsoid robust","population_sharpe","win_probability",0.774,0.753
+"gaussian",36,"Ellipsoid robust","population_sharpe","tie_probability",0.011,0.055
+"gaussian",36,"Ellipsoid robust","realized_sharpe","win_probability",0.628,0.616
+"gaussian",36,"Ellipsoid robust","realized_sharpe","tie_probability",0.017,0.045
+"gaussian",36,"lambda=1,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.7,0.595
+"gaussian",36,"lambda=1,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.03,0.236
+"gaussian",36,"lambda=1,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.621,0.539
+"gaussian",36,"lambda=1,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.024,0.192
+"gaussian",36,"lambda=3,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.761,0.723
+"gaussian",36,"lambda=3,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.015,0.092
+"gaussian",36,"lambda=3,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.639,0.614
+"gaussian",36,"lambda=3,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.027,0.076
+"gaussian",36,"lambda=5,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.731,0.703
+"gaussian",36,"lambda=5,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.01,0.056
+"gaussian",36,"lambda=5,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.606,0.587
+"gaussian",36,"lambda=5,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.01,0.048
+"gaussian",36,"lambda=1,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.79,0.744
+"gaussian",36,"lambda=1,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.02,0.107
+"gaussian",36,"lambda=1,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.661,0.626
+"gaussian",36,"lambda=1,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.01,0.086
+"gaussian",36,"lambda=3,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.774,0.753
+"gaussian",36,"lambda=3,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.011,0.055
+"gaussian",36,"lambda=3,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.628,0.616
+"gaussian",36,"lambda=3,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.017,0.045
+"gaussian",36,"lambda=5,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.742,0.731
+"gaussian",36,"lambda=5,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.007,0.024
+"gaussian",36,"lambda=5,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.615,0.607
+"gaussian",36,"lambda=5,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.006,0.019
+"gaussian",36,"lambda=1,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.882,0.875
+"gaussian",36,"lambda=1,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.002,0.017
+"gaussian",36,"lambda=1,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.693,0.687
+"gaussian",36,"lambda=1,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.001,0.018
+"gaussian",36,"lambda=3,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.804,0.799
+"gaussian",36,"lambda=3,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.001,0.01
+"gaussian",36,"lambda=3,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.652,0.648
+"gaussian",36,"lambda=3,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.007
+"gaussian",36,"lambda=5,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.734,0.732
+"gaussian",36,"lambda=5,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.004
+"gaussian",36,"lambda=5,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.613,0.612
+"gaussian",36,"lambda=5,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.001,0.002
+"gaussian",36,"lambda=1,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.691,0.69
+"gaussian",36,"lambda=1,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",36,"lambda=3,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.82,0.818
+"gaussian",36,"lambda=3,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.003
+"gaussian",36,"lambda=3,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.643,0.64
+"gaussian",36,"lambda=3,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.003
+"gaussian",36,"lambda=5,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.729,0.726
+"gaussian",36,"lambda=5,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.004
+"gaussian",36,"lambda=5,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.598,0.597
+"gaussian",36,"lambda=5,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.002
+"gaussian",36,"lambda=1,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.687,0.686
+"gaussian",36,"lambda=1,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",36,"lambda=3,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.809,0.808
+"gaussian",36,"lambda=3,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",36,"lambda=3,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.631,0.629
+"gaussian",36,"lambda=3,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.002
+"gaussian",36,"lambda=5,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.711,0.71
+"gaussian",36,"lambda=5,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",36,"lambda=5,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.593,0.593
+"gaussian",36,"lambda=5,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",60,"Maximum Sharpe","population_sharpe","win_probability",0.567,0.543
+"gaussian",60,"Maximum Sharpe","population_sharpe","tie_probability",0.007,0.054
+"gaussian",60,"Maximum Sharpe","realized_sharpe","win_probability",0.524,0.507
+"gaussian",60,"Maximum Sharpe","realized_sharpe","tie_probability",0.012,0.047
+"gaussian",60,"Shrinkage","population_sharpe","win_probability",0.583,0.557
+"gaussian",60,"Shrinkage","population_sharpe","tie_probability",0.012,0.062
+"gaussian",60,"Shrinkage","realized_sharpe","win_probability",0.51,0.491
+"gaussian",60,"Shrinkage","realized_sharpe","tie_probability",0.015,0.057
+"gaussian",60,"Box robust","population_sharpe","win_probability",0.484,0.454
+"gaussian",60,"Box robust","population_sharpe","tie_probability",0.018,0.07
+"gaussian",60,"Box robust","realized_sharpe","win_probability",0.464,0.442
+"gaussian",60,"Box robust","realized_sharpe","tie_probability",0.011,0.061
+"gaussian",60,"Ellipsoid robust","population_sharpe","win_probability",0.773,0.76
+"gaussian",60,"Ellipsoid robust","population_sharpe","tie_probability",0.011,0.036
+"gaussian",60,"Ellipsoid robust","realized_sharpe","win_probability",0.624,0.612
+"gaussian",60,"Ellipsoid robust","realized_sharpe","tie_probability",0.01,0.036
+"gaussian",60,"lambda=1,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.731,0.652
+"gaussian",60,"lambda=1,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.03,0.187
+"gaussian",60,"lambda=1,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.617,0.546
+"gaussian",60,"lambda=1,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.03,0.172
+"gaussian",60,"lambda=3,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.757,0.735
+"gaussian",60,"lambda=3,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.014,0.059
+"gaussian",60,"lambda=3,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.621,0.597
+"gaussian",60,"lambda=3,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.013,0.053
+"gaussian",60,"lambda=5,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.693,0.677
+"gaussian",60,"lambda=5,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.004,0.033
+"gaussian",60,"lambda=5,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.599,0.588
+"gaussian",60,"lambda=5,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.007,0.026
+"gaussian",60,"lambda=1,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.794,0.754
+"gaussian",60,"lambda=1,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.016,0.097
+"gaussian",60,"lambda=1,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.641,0.604
+"gaussian",60,"lambda=1,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.012,0.093
+"gaussian",60,"lambda=3,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.773,0.76
+"gaussian",60,"lambda=3,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.011,0.036
+"gaussian",60,"lambda=3,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.624,0.612
+"gaussian",60,"lambda=3,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.01,0.036
+"gaussian",60,"lambda=5,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.688,0.681
+"gaussian",60,"lambda=5,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.004,0.021
+"gaussian",60,"lambda=5,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.602,0.594
+"gaussian",60,"lambda=5,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.002,0.014
+"gaussian",60,"lambda=1,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.855,0.849
+"gaussian",60,"lambda=1,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.001,0.024
+"gaussian",60,"lambda=1,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.677,0.668
+"gaussian",60,"lambda=1,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.003,0.022
+"gaussian",60,"lambda=3,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.773,0.769
+"gaussian",60,"lambda=3,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.001,0.01
+"gaussian",60,"lambda=3,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.637,0.635
+"gaussian",60,"lambda=3,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.002,0.009
+"gaussian",60,"lambda=5,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.687,0.687
+"gaussian",60,"lambda=5,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.002,0.004
+"gaussian",60,"lambda=5,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.586,0.584
+"gaussian",60,"lambda=5,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.003
+"gaussian",60,"lambda=1,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.883,0.882
+"gaussian",60,"lambda=1,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.004
+"gaussian",60,"lambda=1,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.68,0.678
+"gaussian",60,"lambda=1,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.003
+"gaussian",60,"lambda=3,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.758,0.758
+"gaussian",60,"lambda=3,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.001,0.003
+"gaussian",60,"lambda=3,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.626,0.624
+"gaussian",60,"lambda=3,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.001,0.004
+"gaussian",60,"lambda=5,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.659,0.658
+"gaussian",60,"lambda=5,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.003
+"gaussian",60,"lambda=5,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.585,0.583
+"gaussian",60,"lambda=5,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.002
+"gaussian",60,"lambda=1,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.884,0.884
+"gaussian",60,"lambda=1,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",60,"lambda=1,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.663,0.663
+"gaussian",60,"lambda=1,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",60,"lambda=3,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.751,0.75
+"gaussian",60,"lambda=3,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.002
+"gaussian",60,"lambda=3,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.608,0.607
+"gaussian",60,"lambda=3,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",60,"lambda=5,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.651,0.65
+"gaussian",60,"lambda=5,delta=4","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.001,0.002
+"gaussian",60,"lambda=5,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.57,0.569
+"gaussian",60,"lambda=5,delta=4","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",120,"Maximum Sharpe","population_sharpe","win_probability",0.586,0.575
+"gaussian",120,"Maximum Sharpe","population_sharpe","tie_probability",0.005,0.021
+"gaussian",120,"Maximum Sharpe","realized_sharpe","win_probability",0.524,0.517
+"gaussian",120,"Maximum Sharpe","realized_sharpe","tie_probability",0.006,0.018
+"gaussian",120,"Shrinkage","population_sharpe","win_probability",0.521,0.514
+"gaussian",120,"Shrinkage","population_sharpe","tie_probability",0.007,0.021
+"gaussian",120,"Shrinkage","realized_sharpe","win_probability",0.532,0.522
+"gaussian",120,"Shrinkage","realized_sharpe","tie_probability",0.007,0.02
+"gaussian",120,"Box robust","population_sharpe","win_probability",0.514,0.497
+"gaussian",120,"Box robust","population_sharpe","tie_probability",0.007,0.034
+"gaussian",120,"Box robust","realized_sharpe","win_probability",0.472,0.459
+"gaussian",120,"Box robust","realized_sharpe","tie_probability",0.008,0.034
+"gaussian",120,"Ellipsoid robust","population_sharpe","win_probability",0.793,0.786
+"gaussian",120,"Ellipsoid robust","population_sharpe","tie_probability",0.003,0.013
+"gaussian",120,"Ellipsoid robust","realized_sharpe","win_probability",0.639,0.632
+"gaussian",120,"Ellipsoid robust","realized_sharpe","tie_probability",0.002,0.012
+"gaussian",120,"lambda=1,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.737,0.682
+"gaussian",120,"lambda=1,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.027,0.161
+"gaussian",120,"lambda=1,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.621,0.572
+"gaussian",120,"lambda=1,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.025,0.146
+"gaussian",120,"lambda=3,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.788,0.775
+"gaussian",120,"lambda=3,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.005,0.023
+"gaussian",120,"lambda=3,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.637,0.627
+"gaussian",120,"lambda=3,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.005,0.022
+"gaussian",120,"lambda=5,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.686,0.683
+"gaussian",120,"lambda=5,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.001,0.005
+"gaussian",120,"lambda=5,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.594,0.592
+"gaussian",120,"lambda=5,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.001,0.004
+"gaussian",120,"lambda=1,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.802,0.777
+"gaussian",120,"lambda=1,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.011,0.084
+"gaussian",120,"lambda=1,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.653,0.633
+"gaussian",120,"lambda=1,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.012,0.073
+"gaussian",120,"lambda=3,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.793,0.786
+"gaussian",120,"lambda=3,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.003,0.013
+"gaussian",120,"lambda=3,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.639,0.632
+"gaussian",120,"lambda=3,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.002,0.012
+"gaussian",120,"lambda=5,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.668,0.667
+"gaussian",120,"lambda=5,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",120,"lambda=5,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.584,0.583
+"gaussian",120,"lambda=5,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",120,"lambda=1,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.885,0.878
+"gaussian",120,"lambda=1,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.002,0.012
+"gaussian",120,"lambda=1,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.698,0.693
+"gaussian",120,"lambda=1,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.007
+"gaussian",120,"lambda=3,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.77,0.769
+"gaussian",120,"lambda=3,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.001,0.002
+"gaussian",120,"lambda=3,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.614,0.612
+"gaussian",120,"lambda=3,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.002
+"gaussian",120,"lambda=1,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.898,0.897
+"gaussian",120,"lambda=1,delta=3","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",120,"lambda=1,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.691,0.69
+"gaussian",120,"lambda=1,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",120,"lambda=3,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.601,0.6
+"gaussian",120,"lambda=3,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",240,"Maximum Sharpe","population_sharpe","win_probability",0.569,0.569
+"gaussian",240,"Maximum Sharpe","population_sharpe","tie_probability",0,0.002
+"gaussian",240,"Maximum Sharpe","realized_sharpe","win_probability",0.518,0.518
+"gaussian",240,"Maximum Sharpe","realized_sharpe","tie_probability",0,0.001
+"gaussian",240,"Shrinkage","population_sharpe","win_probability",0.465,0.465
+"gaussian",240,"Shrinkage","population_sharpe","tie_probability",0,0.001
+"gaussian",240,"Shrinkage","realized_sharpe","win_probability",0.5,0.5
+"gaussian",240,"Shrinkage","realized_sharpe","tie_probability",0,0.001
+"gaussian",240,"Box robust","population_sharpe","win_probability",0.509,0.508
+"gaussian",240,"Box robust","population_sharpe","tie_probability",0.001,0.003
+"gaussian",240,"Ellipsoid robust","population_sharpe","win_probability",0.78,0.78
+"gaussian",240,"Ellipsoid robust","population_sharpe","tie_probability",0,0.001
+"gaussian",240,"Ellipsoid robust","realized_sharpe","win_probability",0.632,0.632
+"gaussian",240,"Ellipsoid robust","realized_sharpe","tie_probability",0,0.001
+"gaussian",240,"lambda=1,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.816,0.774
+"gaussian",240,"lambda=1,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.015,0.096
+"gaussian",240,"lambda=1,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.662,0.619
+"gaussian",240,"lambda=1,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.012,0.094
+"gaussian",240,"lambda=3,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.793,0.793
+"gaussian",240,"lambda=3,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.001,0.002
+"gaussian",240,"lambda=5,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.649,0.649
+"gaussian",240,"lambda=5,delta=0.5","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",240,"lambda=5,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.558,0.558
+"gaussian",240,"lambda=5,delta=0.5","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",240,"lambda=1,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.853,0.835
+"gaussian",240,"lambda=1,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.01,0.043
+"gaussian",240,"lambda=1,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.678,0.661
+"gaussian",240,"lambda=1,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0.005,0.041
+"gaussian",240,"lambda=3,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.78,0.78
+"gaussian",240,"lambda=3,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",240,"lambda=3,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.632,0.632
+"gaussian",240,"lambda=3,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",240,"lambda=5,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.614,0.614
+"gaussian",240,"lambda=5,delta=1","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",240,"lambda=5,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.54,0.539
+"gaussian",240,"lambda=5,delta=1","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",240,"lambda=1,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.897,0.89
+"gaussian",240,"lambda=1,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0.001,0.008
+"gaussian",240,"lambda=1,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.704,0.697
+"gaussian",240,"lambda=1,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.008
+"gaussian",240,"lambda=3,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_win_probability",0.744,0.744
+"gaussian",240,"lambda=3,delta=2","population_sharpe_vs_nominal_","population_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",240,"lambda=3,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.607,0.607
+"gaussian",240,"lambda=3,delta=2","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.001
+"gaussian",240,"lambda=1,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_win_probability",0.689,0.688
+"gaussian",240,"lambda=1,delta=3","realized_sharpe_vs_nominal_","realized_sharpe_vs_nominal_tie_probability",0,0.001
+"student_t5",24,"Maximum Sharpe","population_sharpe","win_probability",0.627,0.586
+"student_t5",24,"Maximum Sharpe","population_sharpe","tie_probability",0.033,0.099
+"student_t5",24,"Maximum Sharpe","realized_sharpe","win_probability",0.562,0.528
+"student_t5",24,"Maximum Sharpe","realized_sharpe","tie_probability",0.023,0.087
+"student_t5",24,"Shrinkage","population_sharpe","win_probability",0.613,0.557
+"student_t5",24,"Shrinkage","population_sharpe","tie_probability",0.031,0.136
+"student_t5",24,"Shrinkage","realized_sharpe","win_probability",0.528,0.479
+"student_t5",24,"Shrinkage","realized_sharpe","tie_probability",0.015,0.117
+"student_t5",24,"Box robust","population_sharpe","win_probability",0.504,0.442
+"student_t5",24,"Box robust","population_sharpe","tie_probability",0.03,0.15
+"student_t5",24,"Box robust","realized_sharpe","win_probability",0.478,0.427
+"student_t5",24,"Box robust","realized_sharpe","tie_probability",0.023,0.138
+"student_t5",24,"Ellipsoid robust","population_sharpe","win_probability",0.783,0.761
+"student_t5",24,"Ellipsoid robust","population_sharpe","tie_probability",0.012,0.061
+"student_t5",24,"Ellipsoid robust","realized_sharpe","win_probability",0.65,0.628
+"student_t5",24,"Ellipsoid robust","realized_sharpe","tie_probability",0.016,0.057
+"student_t5",36,"Maximum Sharpe","population_sharpe","win_probability",0.633,0.599
+"student_t5",36,"Maximum Sharpe","population_sharpe","tie_probability",0.015,0.082
+"student_t5",36,"Maximum Sharpe","realized_sharpe","win_probability",0.562,0.537
+"student_t5",36,"Maximum Sharpe","realized_sharpe","tie_probability",0.017,0.066
+"student_t5",36,"Shrinkage","population_sharpe","win_probability",0.61,0.575
+"student_t5",36,"Shrinkage","population_sharpe","tie_probability",0.015,0.082
+"student_t5",36,"Shrinkage","realized_sharpe","win_probability",0.535,0.508
+"student_t5",36,"Shrinkage","realized_sharpe","tie_probability",0.014,0.066
+"student_t5",36,"Box robust","population_sharpe","win_probability",0.5,0.463
+"student_t5",36,"Box robust","population_sharpe","tie_probability",0.029,0.1
+"student_t5",36,"Box robust","realized_sharpe","win_probability",0.488,0.46
+"student_t5",36,"Box robust","realized_sharpe","tie_probability",0.019,0.088
+"student_t5",36,"Ellipsoid robust","population_sharpe","win_probability",0.77,0.747
+"student_t5",36,"Ellipsoid robust","population_sharpe","tie_probability",0.014,0.054
+"student_t5",36,"Ellipsoid robust","realized_sharpe","win_probability",0.64,0.622
+"student_t5",36,"Ellipsoid robust","realized_sharpe","tie_probability",0.014,0.044
+"student_t5",60,"Maximum Sharpe","population_sharpe","win_probability",0.609,0.59
+"student_t5",60,"Maximum Sharpe","population_sharpe","tie_probability",0.015,0.055
+"student_t5",60,"Maximum Sharpe","realized_sharpe","win_probability",0.554,0.536
+"student_t5",60,"Maximum Sharpe","realized_sharpe","tie_probability",0.012,0.044
+"student_t5",60,"Shrinkage","population_sharpe","win_probability",0.618,0.594
+"student_t5",60,"Shrinkage","population_sharpe","tie_probability",0.006,0.051
+"student_t5",60,"Shrinkage","realized_sharpe","win_probability",0.519,0.506
+"student_t5",60,"Shrinkage","realized_sharpe","tie_probability",0.011,0.04
+"student_t5",60,"Box robust","population_sharpe","win_probability",0.522,0.499
+"student_t5",60,"Box robust","population_sharpe","tie_probability",0.01,0.07
+"student_t5",60,"Box robust","realized_sharpe","win_probability",0.483,0.462
+"student_t5",60,"Box robust","realized_sharpe","tie_probability",0.012,0.056
+"student_t5",60,"Ellipsoid robust","population_sharpe","win_probability",0.779,0.773
+"student_t5",60,"Ellipsoid robust","population_sharpe","tie_probability",0.006,0.032
+"student_t5",60,"Ellipsoid robust","realized_sharpe","win_probability",0.648,0.64
+"student_t5",60,"Ellipsoid robust","realized_sharpe","tie_probability",0.003,0.026
+"student_t5",120,"Maximum Sharpe","population_sharpe","win_probability",0.585,0.579
+"student_t5",120,"Maximum Sharpe","population_sharpe","tie_probability",0.008,0.021
+"student_t5",120,"Maximum Sharpe","realized_sharpe","win_probability",0.522,0.515
+"student_t5",120,"Maximum Sharpe","realized_sharpe","tie_probability",0.004,0.017
+"student_t5",120,"Shrinkage","population_sharpe","win_probability",0.516,0.511
+"student_t5",120,"Shrinkage","population_sharpe","tie_probability",0.008,0.019
+"student_t5",120,"Shrinkage","realized_sharpe","win_probability",0.528,0.52
+"student_t5",120,"Shrinkage","realized_sharpe","tie_probability",0.003,0.017
+"student_t5",120,"Box robust","population_sharpe","win_probability",0.515,0.506
+"student_t5",120,"Box robust","population_sharpe","tie_probability",0.009,0.03
+"student_t5",120,"Box robust","realized_sharpe","win_probability",0.489,0.482
+"student_t5",120,"Box robust","realized_sharpe","tie_probability",0.008,0.023
+"student_t5",120,"Ellipsoid robust","population_sharpe","win_probability",0.785,0.783
+"student_t5",120,"Ellipsoid robust","population_sharpe","tie_probability",0.003,0.007
+"student_t5",120,"Ellipsoid robust","realized_sharpe","win_probability",0.647,0.644
+"student_t5",120,"Ellipsoid robust","realized_sharpe","tie_probability",0.001,0.007
+"student_t5",240,"Maximum Sharpe","population_sharpe","win_probability",0.558,0.557
+"student_t5",240,"Maximum Sharpe","population_sharpe","tie_probability",0.001,0.002
+"student_t5",240,"Box robust","population_sharpe","win_probability",0.518,0.516
+"student_t5",240,"Box robust","population_sharpe","tie_probability",0,0.003
+"student_t5",240,"Box robust","realized_sharpe","win_probability",0.476,0.475
+"student_t5",240,"Box robust","realized_sharpe","tie_probability",0,0.002
+"risk_off_shift",24,"Maximum Sharpe","population_sharpe","win_probability",0.617,0.576
+"risk_off_shift",24,"Maximum Sharpe","population_sharpe","tie_probability",0.033,0.102
+"risk_off_shift",24,"Maximum Sharpe","realized_sharpe","win_probability",0.605,0.567
+"risk_off_shift",24,"Maximum Sharpe","realized_sharpe","tie_probability",0.031,0.101
+"risk_off_shift",24,"Shrinkage","population_sharpe","win_probability",0.249,0.201
+"risk_off_shift",24,"Shrinkage","population_sharpe","tie_probability",0.029,0.11
+"risk_off_shift",24,"Shrinkage","realized_sharpe","win_probability",0.343,0.298
+"risk_off_shift",24,"Shrinkage","realized_sharpe","tie_probability",0.031,0.116
+"risk_off_shift",24,"Box robust","population_sharpe","win_probability",0.869,0.816
+"risk_off_shift",24,"Box robust","population_sharpe","tie_probability",0.026,0.127
+"risk_off_shift",24,"Box robust","realized_sharpe","win_probability",0.825,0.766
+"risk_off_shift",24,"Box robust","realized_sharpe","tie_probability",0.025,0.135
+"risk_off_shift",24,"Ellipsoid robust","population_sharpe","win_probability",0.821,0.784
+"risk_off_shift",24,"Ellipsoid robust","population_sharpe","tie_probability",0.015,0.065
+"risk_off_shift",24,"Ellipsoid robust","realized_sharpe","win_probability",0.781,0.756
+"risk_off_shift",24,"Ellipsoid robust","realized_sharpe","tie_probability",0.016,0.062
+"risk_off_shift",24,"Oracle MV","population_sharpe","win_probability",0.907,0.888
+"risk_off_shift",24,"Oracle MV","population_sharpe","tie_probability",0.003,0.07
+"risk_off_shift",24,"Oracle MV","realized_sharpe","win_probability",0.907,0.894
+"risk_off_shift",24,"Oracle MV","realized_sharpe","tie_probability",0.01,0.069
+"risk_off_shift",36,"Maximum Sharpe","population_sharpe","win_probability",0.642,0.624
+"risk_off_shift",36,"Maximum Sharpe","population_sharpe","tie_probability",0.023,0.06
+"risk_off_shift",36,"Maximum Sharpe","realized_sharpe","win_probability",0.615,0.591
+"risk_off_shift",36,"Maximum Sharpe","realized_sharpe","tie_probability",0.021,0.073
+"risk_off_shift",36,"Shrinkage","population_sharpe","win_probability",0.202,0.175
+"risk_off_shift",36,"Shrinkage","population_sharpe","tie_probability",0.024,0.08
+"risk_off_shift",36,"Shrinkage","realized_sharpe","win_probability",0.314,0.277
+"risk_off_shift",36,"Shrinkage","realized_sharpe","tie_probability",0.016,0.086
+"risk_off_shift",36,"Box robust","population_sharpe","win_probability",0.902,0.871
+"risk_off_shift",36,"Box robust","population_sharpe","tie_probability",0.021,0.09
+"risk_off_shift",36,"Box robust","realized_sharpe","win_probability",0.852,0.816
+"risk_off_shift",36,"Box robust","realized_sharpe","tie_probability",0.02,0.096
+"risk_off_shift",36,"Ellipsoid robust","population_sharpe","win_probability",0.836,0.819
+"risk_off_shift",36,"Ellipsoid robust","population_sharpe","tie_probability",0.01,0.036
+"risk_off_shift",36,"Ellipsoid robust","realized_sharpe","win_probability",0.799,0.786
+"risk_off_shift",36,"Ellipsoid robust","realized_sharpe","tie_probability",0.008,0.037
+"risk_off_shift",36,"Oracle MV","population_sharpe","win_probability",0.917,0.913
+"risk_off_shift",36,"Oracle MV","population_sharpe","tie_probability",0.005,0.055
+"risk_off_shift",36,"Oracle MV","realized_sharpe","win_probability",0.922,0.915
+"risk_off_shift",36,"Oracle MV","realized_sharpe","tie_probability",0.005,0.057
+"risk_off_shift",60,"Maximum Sharpe","population_sharpe","win_probability",0.627,0.615
+"risk_off_shift",60,"Maximum Sharpe","population_sharpe","tie_probability",0.012,0.036
+"risk_off_shift",60,"Maximum Sharpe","realized_sharpe","win_probability",0.605,0.592
+"risk_off_shift",60,"Maximum Sharpe","realized_sharpe","tie_probability",0.016,0.04
+"risk_off_shift",60,"Shrinkage","population_sharpe","win_probability",0.165,0.157
+"risk_off_shift",60,"Shrinkage","population_sharpe","tie_probability",0.009,0.027
+"risk_off_shift",60,"Shrinkage","realized_sharpe","win_probability",0.262,0.248
+"risk_off_shift",60,"Shrinkage","realized_sharpe","tie_probability",0.008,0.033
+"risk_off_shift",60,"Box robust","population_sharpe","win_probability",0.959,0.944
+"risk_off_shift",60,"Box robust","population_sharpe","tie_probability",0.015,0.04
+"risk_off_shift",60,"Box robust","realized_sharpe","win_probability",0.915,0.899
+"risk_off_shift",60,"Box robust","realized_sharpe","tie_probability",0.014,0.052
+"risk_off_shift",60,"Ellipsoid robust","population_sharpe","win_probability",0.875,0.868
+"risk_off_shift",60,"Ellipsoid robust","population_sharpe","tie_probability",0.005,0.019
+"risk_off_shift",60,"Ellipsoid robust","realized_sharpe","win_probability",0.854,0.847
+"risk_off_shift",60,"Ellipsoid robust","realized_sharpe","tie_probability",0.005,0.019
+"risk_off_shift",60,"Oracle MV","population_sharpe","win_probability",0.959,0.957
+"risk_off_shift",60,"Oracle MV","population_sharpe","tie_probability",0,0.03
+"risk_off_shift",60,"Oracle MV","realized_sharpe","win_probability",0.959,0.958
+"risk_off_shift",60,"Oracle MV","realized_sharpe","tie_probability",0.002,0.029
+"risk_off_shift",120,"Maximum Sharpe","population_sharpe","win_probability",0.613,0.607
+"risk_off_shift",120,"Maximum Sharpe","population_sharpe","tie_probability",0.005,0.018
+"risk_off_shift",120,"Maximum Sharpe","realized_sharpe","win_probability",0.617,0.611
+"risk_off_shift",120,"Maximum Sharpe","realized_sharpe","tie_probability",0.005,0.018
+"risk_off_shift",120,"Shrinkage","population_sharpe","win_probability",0.089,0.082
+"risk_off_shift",120,"Shrinkage","population_sharpe","tie_probability",0.003,0.014
+"risk_off_shift",120,"Shrinkage","realized_sharpe","win_probability",0.172,0.164
+"risk_off_shift",120,"Shrinkage","realized_sharpe","tie_probability",0.003,0.015
+"risk_off_shift",120,"Box robust","population_sharpe","win_probability",0.984,0.975
+"risk_off_shift",120,"Box robust","population_sharpe","tie_probability",0.005,0.022
+"risk_off_shift",120,"Box robust","realized_sharpe","win_probability",0.957,0.943
+"risk_off_shift",120,"Box robust","realized_sharpe","tie_probability",0.003,0.023
+"risk_off_shift",120,"Ellipsoid robust","population_sharpe","win_probability",0.923,0.917
+"risk_off_shift",120,"Ellipsoid robust","population_sharpe","tie_probability",0.002,0.009
+"risk_off_shift",120,"Ellipsoid robust","realized_sharpe","win_probability",0.912,0.909
+"risk_off_shift",120,"Ellipsoid robust","realized_sharpe","tie_probability",0.005,0.008
+"risk_off_shift",120,"Oracle MV","population_sharpe","win_probability",0.98,0.979
+"risk_off_shift",120,"Oracle MV","population_sharpe","tie_probability",0,0.017
+"risk_off_shift",120,"Oracle MV","realized_sharpe","win_probability",0.979,0.978
+"risk_off_shift",120,"Oracle MV","realized_sharpe","tie_probability",0.002,0.013
+"risk_off_shift",240,"Maximum Sharpe","population_sharpe","win_probability",0.682,0.681
+"risk_off_shift",240,"Maximum Sharpe","population_sharpe","tie_probability",0.001,0.004
+"risk_off_shift",240,"Maximum Sharpe","realized_sharpe","win_probability",0.68,0.677
+"risk_off_shift",240,"Maximum Sharpe","realized_sharpe","tie_probability",0.004,0.008
+"risk_off_shift",240,"Shrinkage","population_sharpe","win_probability",0.049,0.047
+"risk_off_shift",240,"Shrinkage","population_sharpe","tie_probability",0.001,0.003
+"risk_off_shift",240,"Shrinkage","realized_sharpe","win_probability",0.099,0.097
+"risk_off_shift",240,"Shrinkage","realized_sharpe","tie_probability",0.002,0.006
+"risk_off_shift",240,"Box robust","population_sharpe","win_probability",0.992,0.99
+"risk_off_shift",240,"Box robust","population_sharpe","tie_probability",0.003,0.007
+"risk_off_shift",240,"Box robust","realized_sharpe","win_probability",0.976,0.975
+"risk_off_shift",240,"Box robust","realized_sharpe","tie_probability",0.007,0.01
+"risk_off_shift",240,"Ellipsoid robust","population_sharpe","win_probability",0.962,0.961
+"risk_off_shift",240,"Ellipsoid robust","population_sharpe","tie_probability",0.001,0.004
+"risk_off_shift",240,"Ellipsoid robust","realized_sharpe","win_probability",0.959,0.958
+"risk_off_shift",240,"Ellipsoid robust","realized_sharpe","tie_probability",0.003,0.005
+"risk_off_shift",240,"Oracle MV","population_sharpe","win_probability",0.992,0.992
+"risk_off_shift",240,"Oracle MV","population_sharpe","tie_probability",0,0.005
+"risk_off_shift",240,"Oracle MV","realized_sharpe","win_probability",0.993,0.992
+"risk_off_shift",240,"Oracle MV","realized_sharpe","tie_probability",0.002,0.006
+"bond_drawdown_shift",24,"Maximum Sharpe","population_sharpe","win_probability",0.355,0.316
+"bond_drawdown_shift",24,"Maximum Sharpe","population_sharpe","tie_probability",0.023,0.117
+"bond_drawdown_shift",24,"Maximum Sharpe","realized_sharpe","win_probability",0.369,0.334
+"bond_drawdown_shift",24,"Maximum Sharpe","realized_sharpe","tie_probability",0.019,0.09
+"bond_drawdown_shift",24,"Shrinkage","population_sharpe","win_probability",0.687,0.613
+"bond_drawdown_shift",24,"Shrinkage","population_sharpe","tie_probability",0.022,0.168
+"bond_drawdown_shift",24,"Shrinkage","realized_sharpe","win_probability",0.627,0.58
+"bond_drawdown_shift",24,"Shrinkage","realized_sharpe","tie_probability",0.025,0.125
+"bond_drawdown_shift",24,"Box robust","population_sharpe","win_probability",0.116,0.046
+"bond_drawdown_shift",24,"Box robust","population_sharpe","tie_probability",0.028,0.173
+"bond_drawdown_shift",24,"Box robust","realized_sharpe","win_probability",0.14,0.078
+"bond_drawdown_shift",24,"Box robust","realized_sharpe","tie_probability",0.022,0.14
+"bond_drawdown_shift",24,"Ellipsoid robust","population_sharpe","win_probability",0.207,0.18
+"bond_drawdown_shift",24,"Ellipsoid robust","population_sharpe","tie_probability",0.016,0.079
+"bond_drawdown_shift",24,"Ellipsoid robust","realized_sharpe","win_probability",0.221,0.206
+"bond_drawdown_shift",24,"Ellipsoid robust","realized_sharpe","tie_probability",0.01,0.06
+"bond_drawdown_shift",36,"Maximum Sharpe","population_sharpe","win_probability",0.365,0.335
+"bond_drawdown_shift",36,"Maximum Sharpe","population_sharpe","tie_probability",0.013,0.074
+"bond_drawdown_shift",36,"Maximum Sharpe","realized_sharpe","win_probability",0.367,0.345
+"bond_drawdown_shift",36,"Maximum Sharpe","realized_sharpe","tie_probability",0.018,0.063
+"bond_drawdown_shift",36,"Shrinkage","population_sharpe","win_probability",0.709,0.664
+"bond_drawdown_shift",36,"Shrinkage","population_sharpe","tie_probability",0.018,0.106
+"bond_drawdown_shift",36,"Shrinkage","realized_sharpe","win_probability",0.686,0.648
+"bond_drawdown_shift",36,"Shrinkage","realized_sharpe","tie_probability",0.013,0.082
+"bond_drawdown_shift",36,"Box robust","population_sharpe","win_probability",0.076,0.034
+"bond_drawdown_shift",36,"Box robust","population_sharpe","tie_probability",0.017,0.118
+"bond_drawdown_shift",36,"Box robust","realized_sharpe","win_probability",0.097,0.06
+"bond_drawdown_shift",36,"Box robust","realized_sharpe","tie_probability",0.017,0.093
+"bond_drawdown_shift",36,"Ellipsoid robust","population_sharpe","win_probability",0.17,0.146
+"bond_drawdown_shift",36,"Ellipsoid robust","population_sharpe","tie_probability",0.007,0.051
+"bond_drawdown_shift",36,"Ellipsoid robust","realized_sharpe","win_probability",0.179,0.161
+"bond_drawdown_shift",36,"Ellipsoid robust","realized_sharpe","tie_probability",0.013,0.044
+"bond_drawdown_shift",60,"Maximum Sharpe","population_sharpe","win_probability",0.345,0.324
+"bond_drawdown_shift",60,"Maximum Sharpe","population_sharpe","tie_probability",0.009,0.053
+"bond_drawdown_shift",60,"Maximum Sharpe","realized_sharpe","win_probability",0.355,0.337
+"bond_drawdown_shift",60,"Maximum Sharpe","realized_sharpe","tie_probability",0.01,0.042
+"bond_drawdown_shift",60,"Shrinkage","population_sharpe","win_probability",0.786,0.761
+"bond_drawdown_shift",60,"Shrinkage","population_sharpe","tie_probability",0.009,0.06
+"bond_drawdown_shift",60,"Shrinkage","realized_sharpe","win_probability",0.761,0.741
+"bond_drawdown_shift",60,"Shrinkage","realized_sharpe","tie_probability",0.01,0.044
+"bond_drawdown_shift",60,"Box robust","population_sharpe","win_probability",0.063,0.023
+"bond_drawdown_shift",60,"Box robust","population_sharpe","tie_probability",0.006,0.075
+"bond_drawdown_shift",60,"Box robust","realized_sharpe","win_probability",0.065,0.037
+"bond_drawdown_shift",60,"Box robust","realized_sharpe","tie_probability",0.011,0.057
+"bond_drawdown_shift",60,"Ellipsoid robust","population_sharpe","win_probability",0.136,0.119
+"bond_drawdown_shift",60,"Ellipsoid robust","population_sharpe","tie_probability",0.006,0.031
+"bond_drawdown_shift",60,"Ellipsoid robust","realized_sharpe","win_probability",0.149,0.134
+"bond_drawdown_shift",60,"Ellipsoid robust","realized_sharpe","tie_probability",0.006,0.026
+"bond_drawdown_shift",120,"Maximum Sharpe","population_sharpe","win_probability",0.354,0.344
+"bond_drawdown_shift",120,"Maximum Sharpe","population_sharpe","tie_probability",0.005,0.02
+"bond_drawdown_shift",120,"Maximum Sharpe","realized_sharpe","win_probability",0.353,0.345
+"bond_drawdown_shift",120,"Maximum Sharpe","realized_sharpe","tie_probability",0.006,0.018
+"bond_drawdown_shift",120,"Shrinkage","population_sharpe","win_probability",0.867,0.859
+"bond_drawdown_shift",120,"Shrinkage","population_sharpe","tie_probability",0.001,0.016
+"bond_drawdown_shift",120,"Shrinkage","realized_sharpe","win_probability",0.817,0.813
+"bond_drawdown_shift",120,"Shrinkage","realized_sharpe","tie_probability",0.003,0.011
+"bond_drawdown_shift",120,"Box robust","population_sharpe","win_probability",0.015,0.006
+"bond_drawdown_shift",120,"Box robust","population_sharpe","tie_probability",0.007,0.029
+"bond_drawdown_shift",120,"Box robust","realized_sharpe","win_probability",0.032,0.025
+"bond_drawdown_shift",120,"Box robust","realized_sharpe","tie_probability",0.008,0.024
+"bond_drawdown_shift",120,"Ellipsoid robust","population_sharpe","win_probability",0.078,0.076
+"bond_drawdown_shift",120,"Ellipsoid robust","population_sharpe","tie_probability",0.001,0.01
+"bond_drawdown_shift",120,"Ellipsoid robust","realized_sharpe","win_probability",0.094,0.093
+"bond_drawdown_shift",120,"Ellipsoid robust","realized_sharpe","tie_probability",0.002,0.008
+"bond_drawdown_shift",240,"Maximum Sharpe","population_sharpe","win_probability",0.351,0.35
+"bond_drawdown_shift",240,"Maximum Sharpe","population_sharpe","tie_probability",0,0.003
+"bond_drawdown_shift",240,"Maximum Sharpe","realized_sharpe","win_probability",0.352,0.351
+"bond_drawdown_shift",240,"Maximum Sharpe","realized_sharpe","tie_probability",0.001,0.003
+"bond_drawdown_shift",240,"Shrinkage","population_sharpe","win_probability",0.911,0.909
+"bond_drawdown_shift",240,"Shrinkage","population_sharpe","tie_probability",0,0.003
+"bond_drawdown_shift",240,"Shrinkage","realized_sharpe","win_probability",0.851,0.851
+"bond_drawdown_shift",240,"Shrinkage","realized_sharpe","tie_probability",0.001,0.003
+"bond_drawdown_shift",240,"Box robust","population_sharpe","win_probability",0.004,0.001
+"bond_drawdown_shift",240,"Box robust","population_sharpe","tie_probability",0.002,0.008
+"bond_drawdown_shift",240,"Box robust","realized_sharpe","win_probability",0.01,0.007
+"bond_drawdown_shift",240,"Box robust","realized_sharpe","tie_probability",0.003,0.007
+"bond_drawdown_shift",240,"Ellipsoid robust","population_sharpe","win_probability",0.07,0.069
+"bond_drawdown_shift",240,"Ellipsoid robust","population_sharpe","tie_probability",0,0.002
+"bond_drawdown_shift",240,"Ellipsoid robust","realized_sharpe","win_probability",0.093,0.092
+"bond_drawdown_shift",240,"Ellipsoid robust","realized_sharpe","tie_probability",0.001,0.002
