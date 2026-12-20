@@ -17,7 +17,10 @@ synthetic_market <- function() {
        correlation = correlation, assets = assets)
 }
 
-simulate_returns <- function(T, mu, covariance, periods = 12, seed = NULL) {
+simulate_returns <- function(T, mu, covariance, periods = 12, seed = NULL,
+                             distribution = c("normal", "student_t"), df = 5) {
+  distribution <- match.arg(distribution)
+  if (distribution == "student_t") stopifnot(length(df) == 1, is.finite(df), df > 2)
   validate_covariance(covariance, length(mu))
   stopifnot(is.numeric(mu), all(is.finite(mu)), length(T) == 1,
             T >= 1, T == as.integer(T), periods > 0)
@@ -27,6 +30,10 @@ simulate_returns <- function(T, mu, covariance, periods = 12, seed = NULL) {
   root <- decomposition$vectors %*% diag(sqrt(pmax(decomposition$values, 0)),
                                            nrow = length(mu))
   draws <- matrix(rnorm(T * length(mu)), T, length(mu)) %*% t(root)
+  # A common scale per observation gives a multivariate t with exactly
+  # the supplied covariance when df > 2: E[(df-2)/chi_squared(df)] = 1.
+  if (distribution == "student_t")
+    draws <- draws * sqrt((df - 2) / rchisq(T, df))
   returns <- sweep(draws, 2, mu / periods, "+")
   colnames(returns) <- names(mu)
   returns

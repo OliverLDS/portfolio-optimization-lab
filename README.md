@@ -98,10 +98,20 @@ R/                      Mathematical and computational implementations
 modules/                Thirteen explanations, examples, UIs and servers
 data/                   Synthetic population documentation
 examples/               Reproducible figure generation
+experiments/            Pre-specified Monte Carlo design, results and figures
 tests/                  Base R numerical and reactive assertions
 docs/                   Notation, methodology, references, status, figures
 scripts/                Dependency installer, loader, app and test runners
 AGENTS.md               Persistent mathematical and development conventions
+```
+
+## Experimental validation
+
+The [research experiments](experiments/README.md) use shared Monte Carlo draws, five training windows, 1,000 repetitions per configuration, paired Sharpe comparisons, a full uncertainty/risk-aversion grid, Student-t returns and two opposing regime shifts. Read the [experimental findings](docs/experimental_findings.md) and regenerate the CSV summaries and figures with:
+
+```bash
+Rscript experiments/run_experiments.R
+Rscript experiments/plot_results.R
 ```
 
 ## Reproducibility and limitations

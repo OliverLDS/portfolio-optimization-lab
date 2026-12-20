@@ -7,3 +7,5 @@
 - Check solver status and feasibility. Preserve exact boundary weights where possible. Use independent training and evaluation samples, population and realized metrics separately, fixed seeds, and report distributions.
 - Cite verified primary references. Do not invent numerical findings or a zero-net-alpha derivation. Document incomplete methods.
 - Run Rscript scripts/run_tests.R after changes. Keep module explanations, examples, controls and implementation aligned.
+
+- Keep experimental configurations pre-specified, share training/evaluation draws across methods, retain per-method failure counts and pair denominators, and generate research figures solely from saved experiment data. Document Monte Carlo uncertainty and the limits of synthetic evidence.

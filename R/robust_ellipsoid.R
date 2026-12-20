@@ -104,3 +104,63 @@ ellipsoid_robust <- function(mu, covariance, shape, delta, lambda = 3,
   list(weights = w, objective = objective(w), gap = gap, iterations = iterations,
        status = "converged scalar search and QP; dual bound checked")
 }
+
+# Faster solver for C = (periods/T)Σ, the iid mean-estimation shape.
+# The robust objective is μ'w - λσ² - kσ, k = δ sqrt(periods/T).
+# For fixed t > 0, minimize λσ² - μ'w + k(σ²/t + t)/2.
+# The partial minimum is convex in t; its derivative has the sign of
+# t - σ(w(t)). At its root the quadratic subproblem gives the robust optimum.
+iid_ellipsoid_robust <- function(mu, covariance, T, delta, lambda = 3, periods = 12) {
+  validate_problem(mu, covariance, positive_definite = TRUE)
+  stopifnot(length(T) == 1, T > 0, length(delta) == 1, is.finite(delta),
+            delta >= 0, lambda > 0, periods > 0)
+  if (delta == 0) {
+    w <- mean_variance(mu, covariance, lambda)
+    return(list(weights = w, objective = sum(w * mu) - lambda * sum(w * (covariance %*% w)),
+                gap = 0, iterations = 0L, status = "nominal QP"))
+  }
+  k <- delta * sqrt(periods / T)
+  N <- length(mu)
+  # The bounds follow from ||w||² >= 1/N and the triangle inequality.
+  lower <- sqrt(min(eigen(covariance, symmetric = TRUE, only.values = TRUE)$values) / N)
+  upper <- max(sqrt(diag(covariance)))
+  # Reuse the Cholesky factor for each QP: quadprog expects R^-1 when
+  # factorized=TRUE and the quadratic matrix is R'R = Σ.
+  inverse_R <- backsolve(chol(covariance), diag(N))
+  A <- cbind(rep(1, N), diag(N))
+  b <- c(1, rep(0, N))
+  solve_at <- function(t) {
+    score <- mu / (2 * lambda + k / t)
+    w <- quadprog::solve.QP(inverse_R, score, A, b, meq = 1, factorized = TRUE)$solution
+    check_weights(w)
+    w
+  }
+  residual <- function(t) {
+    w <- solve_at(t)
+    t - sqrt(sum(w * (covariance %*% w)))
+  }
+  left <- residual(lower)
+  right <- residual(upper)
+  if (abs(left) < 1e-12) {
+    root <- lower
+    iterations <- 0L
+  } else if (abs(right) < 1e-12) {
+    root <- upper
+    iterations <- 0L
+  } else {
+    fit <- uniroot(residual, c(lower, upper), f.lower = left, f.upper = right,
+                   tol = 1e-11, check.conv = TRUE)
+    root <- fit$root
+    iterations <- fit$iter
+  }
+  w <- setNames(solve_at(root), names(mu))
+  Sw <- drop(covariance %*% w)
+  sigma <- sqrt(sum(w * Sw))
+  # Concavity gives an independent global certificate on the simplex:
+  # f(v)-f(w) <= grad'(v-w) <= max(grad)-grad'w.
+  gradient <- mu - (2 * lambda + k / sigma) * Sw
+  gap <- max(0, max(gradient) - sum(gradient * w))
+  if (gap > 1e-7) stop(sprintf("IID robust optimality gap %.3g exceeds tolerance.", gap))
+  list(weights = w, objective = sum(w * mu) - lambda * sigma^2 - k * sigma,
+       gap = gap, iterations = iterations, status = "converged root and QP; gradient bound checked")
+}

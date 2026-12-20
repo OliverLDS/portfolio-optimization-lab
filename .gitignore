@@ -4,3 +4,6 @@
 .Ruserdata
 .DS_Store
 renv/library/
+
+/experiments/pilot_results/
+/experiments/results/replicates_*.csv.gz
