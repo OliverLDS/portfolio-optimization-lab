@@ -34,7 +34,7 @@ jobs:
       - name: Summarize actual ECOS results
         if: always()
         run: |
-          Rscript -e 'd <- read.csv("validation/results/solver_comparison.csv"); e <- d[grepl("^ECOS",d$method), ]; print(with(e,table(method,status,pass,useNA="ifany"))); cat("Conic executions with valid optimal code:",sum(e$status=="0",na.rm=TRUE),"\n"); stopifnot(nrow(e)>0,any(e$status=="0",na.rm=TRUE),all(!is.na(e$pass)),all(e$pass)); print(aggregate(cbind(abs_difference,budget,nonnegativity,cone_residual,independent_dual_gap)~method,e,max,na.rm=TRUE))'
+          Rscript -e 'd <- read.csv("validation/results/solver_comparison.csv"); e <- d[grepl("^ECOS",d$method), ]; print(with(e,table(method,status,pass,useNA="ifany"))); cat("Conic executions with valid optimal code:",sum(e$status=="0",na.rm=TRUE),"\n"); print(aggregate(cbind(abs_difference,budget,nonnegativity,cone_residual,primal_residual,dual_residual,independent_dual_gap)~method,e,max,na.rm=TRUE)); stopifnot(nrow(e)>0,any(e$status=="0",na.rm=TRUE),all(!is.na(e$pass)),all(e$pass))'
       - uses: actions/upload-artifact@v4
         if: always()
         with:

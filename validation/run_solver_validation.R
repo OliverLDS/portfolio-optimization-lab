@@ -31,13 +31,40 @@ certificate <- function(w,mu,S,C,d,l) {
   if (d>0 && z>0) g <- g-d*v/z
   max(0,max(g)-sum(g*w))
 }
+# An independent upper bound for max(a'w-lambda*w'Sw) on the simplex.
+# Enumerate nonempty supports and solve the equality KKT equations. Every
+# feasible candidate gives a global concavity bound via its gradient, even
+# if its support is not optimal. This remains valid for PSD singular S.
+quadratic_upper_bound <- function(a, S, lambda) {
+  n <- length(a)
+  bound_at <- function(w) {
+    g <- a - 2 * lambda * drop(S %*% w)
+    sum(a * w) - lambda * sum(w * (S %*% w)) + max(g) - sum(g * w)
+  }
+  upper <- bound_at(rep(1 / n, n))
+  for (mask in seq_len(2^n - 1)) {
+    j <- which(as.logical(intToBits(mask)[seq_len(n)]))
+    K <- rbind(cbind(2 * lambda * S[j, j, drop = FALSE], 1),
+               c(rep(1, length(j)), 0))
+    candidate <- tryCatch(solve(K, c(a[j], 1)), error = function(e) NULL)
+    if (is.null(candidate) || any(candidate[seq_along(j)] < -1e-10)) next
+    w <- numeric(n)
+    # Make the certificate candidate exactly feasible, without altering the
+    # returned conic allocation being tested.
+    w[j] <- pmax(candidate[seq_along(j)], 0)
+    w <- w / sum(w)
+    upper <- min(upper, bound_at(w))
+  }
+  upper
+}
+
 # For a feasible norm-dual vector u, f(v) <= lambda*w'Sw + max(mu-2lambda*Sw-delta*B'u).
 # Optimize this affine upper bound over the unit ball only when the ordinary
 # gradient certificate is loose or the norm is near zero. Recompute the bound
 # from a normalized feasible u; the optimization status is not the proof.
-dual_certificate <- function(w,mu,S,C,d,l) {
+dual_certificate <- function(w,mu,S,C,d,l,refine=FALSE) {
   g <- certificate(w,mu,S,C,d,l)
-  if(is.finite(g) && g < 1e-7) return(g)
+  if(is.finite(g) && g < 1e-7 && !refine) return(g)
   n <- length(w); B <- audit_factor(C,n); base <- mu-2*l*drop(S%*%w)
   solve <- nloptr::nloptr(c(rep(0,n),max(base)),
     eval_f=function(x) x[n+1], eval_grad_f=function(x) c(rep(0,n),1),
@@ -45,7 +72,21 @@ dual_certificate <- function(w,mu,S,C,d,l) {
     eval_jac_g_ineq=function(x) rbind(c(2*x[1:n],0),cbind(-d*t(B),-1)),
     opts=list(algorithm='NLOPT_LD_SLSQP',xtol_rel=1e-12,ftol_abs=1e-14,maxeval=2000))
   u <- solve$solution[1:n]; u <- u/max(1,sqrt(sum(u^2)))
-  max(0,l*sum(w*(S%*%w))+max(base-d*drop(crossprod(B,u)))-objective(w,mu,S,C,d,l))
+  tangent <- l*sum(w*(S%*%w))+max(base-d*drop(crossprod(B,u)))
+  if (refine) {
+    # The norm support inequality is global for any feasible u. Retaining
+    # the quadratic term rather than linearizing it gives a tighter bound
+    # on the same objective. Also try the norm direction at the returned w.
+    candidates <- list(u)
+    z <- drop(B %*% w)
+    if (sum(z^2) > 0) candidates[[2]] <- z / sqrt(sum(z^2))
+    upper <- vapply(candidates, function(v) {
+      v <- v / max(1, sqrt(sum(v^2)))
+      quadratic_upper_bound(mu - d * drop(crossprod(B, v)), S, l)
+    }, numeric(1))
+    tangent <- min(tangent, upper)
+  }
+  max(0, tangent-objective(w,mu,S,C,d,l))
 }
 cases <- list()
 add <- function(label,mu,S,C,d,l,T=NA_real_,proportional=FALSE,domain='valid') {
@@ -97,7 +138,9 @@ for (i in seq_along(cases)) {
     fits$ECOS_loose <- run(function() ecos_reference(mu,S,C,d,l,1e-7))
     fits$ECOS_production <- run(function() {
       fit <- solve_socp(mu,S,C,d,l)
-      list(weights=fit$weights,status=as.character(fit$status[1]),cone=max(fit$residuals),info=fit$info)
+      list(weights=fit$weights,status=as.character(fit$status[1]),cone=max(fit$residuals),
+           pres=unname(fit$solver_summary["pres"]),dres=unname(fit$solver_summary["dres"]),
+           gap=unname(fit$solver_summary["gap"]),info=fit$info)
     })
   } else fits$ECOS <- list(status='unavailable',info='ECOSolveR absent')
   if(length(mu)==2 && a$domain=='valid') {
@@ -120,9 +163,13 @@ for (i in seq_along(cases)) {
       cone_violation <- function(z) max(0,sqrt(sum(z[-1]^2))-z[1])
       lifted_cone <- max(cone_violation(slack[n+seq_len(n+2)]),cone_violation(tail(slack,n+1)))
     }
-    dual_gap <- if(length(w)) dual_certificate(w,mu,S,C,d,l) else NA_real_
+    tangent_gap <- if(length(w)) dual_certificate(w,mu,S,C,d,l) else NA_real_
+    dual_gap <- tangent_gap
+    if (length(w) && grepl("^ECOS", method) && is.finite(tangent_gap) && tangent_gap > tol)
+      dual_gap <- min(tangent_gap, dual_certificate(w,mu,S,C,d,l,refine=TRUE))
     status_ok <- if(method %in% c('SLSQP','SLSQP_loose')) fit$status %in% c('3','4') else
-      if(method %in% c('ECOS','ECOS_loose','ECOS_production')) fit$status=='0' && fit$cone<=feas_tol else TRUE
+      if(method %in% c('ECOS','ECOS_loose','ECOS_production')) fit$status=='0' && fit$cone<=feas_tol &&
+        is.finite(fit$pres) && fit$pres<=feas_tol && is.finite(fit$dres) && fit$dres<=feas_tol else TRUE
     pass <- if(fit$status=='unavailable') NA else if(expected_error) fit$status=='error' else
       length(w)>0 && is.finite(diff) && diff<=tol && budget<=feas_tol && nonneg<=feas_tol &&
       status_ok && (method %in% c('grid','SLSQP_loose','ECOS_loose') || dual_gap<=tol)
@@ -133,13 +180,13 @@ for (i in seq_along(cases)) {
       max_weight_difference=if(length(w)&&length(rw)) max(abs(w-rw)) else NA_real_,budget=budget,nonnegativity=nonneg,
       cone_residual=field(fit,'cone'),lifted_cone_residual=lifted_cone,primal_residual=field(fit,'pres'),dual_residual=field(fit,'dres'),reported_gap=field(fit,'gap'),
       independent_gradient_gap=if(length(w)) certificate(w,mu,S,C,d,l) else NA_real_,
-      independent_dual_gap=dual_gap,condition=kappa(S,exact=TRUE),seconds=field(fit,'seconds'),pass=pass)
+      independent_tangent_gap=tangent_gap,independent_dual_gap=dual_gap,condition=kappa(S,exact=TRUE),seconds=field(fit,'seconds'),pass=pass)
   }
 }
 result<-do.call(rbind,rows)
 dir.create('validation/results',recursive=TRUE,showWarnings=FALSE)
 write.csv(result,'validation/results/solver_comparison.csv',row.names=FALSE,na='')
 print(with(result,table(method,pass,useNA='ifany')))
-print(subset(result,!is.na(pass)&!pass,select=c(case,label,method,status,info,abs_difference,objective_tolerance,reported_gap)))
+print(subset(result,!is.na(pass)&!pass,select=c(case,label,method,status,info,abs_difference,objective_tolerance,budget,nonnegativity,cone_residual,primal_residual,dual_residual,reported_gap,independent_tangent_gap,independent_dual_gap)))
 
 if (any(!result$pass, na.rm=TRUE)) stop('Solver comparison has failures; inspect the saved case-level CSV.')

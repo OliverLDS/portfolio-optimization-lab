@@ -30,6 +30,10 @@ validate_browser <- function() {
               isTRUE(all.equal(dom_value, expected, check.attributes = FALSE)))
   }
 
+  snapshot_script <- function(id) sprintf(
+    "JSON.stringify([document.getElementById('%s-results').textContent,document.getElementById('%s-interpretation').textContent])",
+    id, id)
+
   # Check the actual visible image, table, interpretation and error state.
   assert_outputs <- function(id) {
     driver$wait_for_idle()
@@ -43,8 +47,7 @@ validate_browser <- function() {
              " t.querySelector('tbody tr') && s.textContent.trim().length>0 &&",
              " ![p,t,s].some(e=>e.classList.contains('shiny-output-error')));})()"),
       id, id, id))
-    list(table = driver$get_text(paste0("#", id, "-results")),
-         interpretation = driver$get_text(paste0("#", id, "-interpretation")))
+    driver$get_js(snapshot_script(id))
   }
 
   for (directory in directories) {
@@ -60,7 +63,7 @@ validate_browser <- function() {
     for (name in names(controls))
       assert_input(paste0(id, "-", name), controls[[name]], controls[[name]]$value)
     if (id == "10_socp" && requireNamespace("ECOSolveR", quietly = TRUE))
-      stopifnot(grepl("ECOS", baseline$table, fixed = TRUE))
+      stopifnot(grepl("ECOS", baseline, fixed = TRUE))
 
     # Change one control of each available type, through the browser's
     # actual Shiny input bindings. Then click the real reset button.
@@ -71,14 +74,18 @@ validate_browser <- function() {
       choice = setdiff(spec$choices, spec$value)[1],
       toggle = !spec$value))
     names(alternatives) <- paste0(id, "-", selected)
+    driver$run_js(sprintf("window.portfolioBefore = %s;", snapshot_script(id)))
     do.call(driver$set_inputs, c(alternatives, list(wait_ = TRUE)))
+    # wait_for_idle can return before a debounced input triggers a server
+    # recalculation. Require the live output to update as well.
+    driver$wait_for_js(sprintf("(%s) !== window.portfolioBefore", snapshot_script(id)))
     changed <- assert_outputs(id)
     for (name in selected)
       assert_input(paste0(id, "-", name), controls[[name]], alternatives[[paste0(id, "-", name)]])
     stopifnot(!identical(baseline, changed))
 
     driver$click(input = paste0(id, "-reset"))
-    driver$wait_for_idle()
+    driver$wait_for_js(sprintf("(%s) === window.portfolioBefore", snapshot_script(id)))
     restored <- assert_outputs(id)
     for (name in names(controls))
       assert_input(paste0(id, "-", name), controls[[name]], controls[[name]]$value)

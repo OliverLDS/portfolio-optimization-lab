@@ -44,5 +44,6 @@ solve_socp <- function(mu, covariance, shape, delta, lambda = 3) {
   residuals <- conic_residuals(w, covariance, shape, result$x[N+1], result$x[N+2])
   if (max(residuals) > 1e-6) stop("ECOS cone or portfolio residual exceeds tolerance.")
   list(weights = w, objective = sum(mu*w) - delta*result$x[N+1] - lambda*result$x[N+2],
-       residuals = residuals, status = result$retcodes, info = result$infostring)
+       residuals = residuals, status = result$retcodes, solver_summary = result$summary,
+       info = result$infostring)
 }
