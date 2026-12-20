@@ -7,4 +7,4 @@ License: MIT
 Encoding: UTF-8
 Depends: R (>= 4.1.0)
 Imports: shiny, quadprog
-Suggests: ECOSolveR, nloptr
+Suggests: ECOSolveR, nloptr, shinytest2

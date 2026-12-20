@@ -33,7 +33,7 @@ ecos_reference <- function(mu, S, C, delta, lambda, accuracy = 1e-9) {
   n <- length(mu)
   slack <- drop(model$h - model$G %*% fit$x)
   residual <- function(z) max(0, sqrt(sum(z[-1]^2)) - z[1])
-  list(weights = fit$x[seq_len(n)], status = as.character(fit$retcodes['exitflag']),
+  list(weights = fit$x[seq_len(n)], status = as.character(fit$retcodes[[1L]]),
        cone = max(residual(slack[n + seq_len(n + 2)]),
                   residual(tail(slack, n + 1))),
        pres = unname(fit$summary['pres']), dres = unname(fit$summary['dres']),
