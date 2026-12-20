@@ -60,6 +60,7 @@ validate_browser <- function() {
     driver$wait_for_idle()
     stopifnot(identical(driver$get_value(input = "module"), id))
     baseline <- assert_outputs(id)
+    cat("  Default outputs rendered\n")
     for (name in names(controls))
       assert_input(paste0(id, "-", name), controls[[name]], controls[[name]]$value)
     if (id == "10_socp" && requireNamespace("ECOSolveR", quietly = TRUE))
@@ -83,13 +84,17 @@ validate_browser <- function() {
     for (name in selected)
       assert_input(paste0(id, "-", name), controls[[name]], alternatives[[paste0(id, "-", name)]])
     stopifnot(!identical(baseline, changed))
+    cat("  Changed controls acknowledged and new outputs rendered\n")
 
-    driver$click(input = paste0(id, "-reset"))
+    # HTML id values beginning with a digit are valid but require CSS
+    # escaping. Click the real button by DOM id to avoid selector ambiguity.
+    driver$run_js(sprintf("document.getElementById('%s-reset').click();", id))
     driver$wait_for_js(sprintf("(%s) === window.portfolioBefore", snapshot_script(id)))
     restored <- assert_outputs(id)
     for (name in names(controls))
       assert_input(paste0(id, "-", name), controls[[name]], controls[[name]]$value)
     stopifnot(identical(baseline, restored))
+    cat("  Reset restored controls and original outputs\n")
 
     evidence <- rbind(evidence, data.frame(module = id,
       changed_controls = paste(selected, collapse = ";"),
